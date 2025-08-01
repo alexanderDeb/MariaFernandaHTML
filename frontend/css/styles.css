@@ -1,0 +1,304 @@
+/* Dropdown menu para Mascotas */
+.dropdown {
+    position: relative;
+}
+.dropbtn {
+    cursor: pointer;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #4caf50;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10;
+    margin-top: 10px;
+    border-radius: 0 0 8px 8px;
+    padding: 0;
+    left: 0;
+}
+.dropdown-content li {
+    list-style: none;
+}
+.dropdown-content li a {
+    color: #fff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-weight: normal;
+}
+.dropdown-content li a:hover {
+    background-color: #388e3c;
+}
+.dropdown .dropdown-content {
+    display: none;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+footer {
+    background: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.pet-card {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pet-card h2 {
+    margin: 0 0 10px;
+}
+
+.pet-card p {
+    margin: 5px 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px 0;
+    background: #5cb85c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: #4cae4c;
+}
+
+/* Menú superior */
+.top-menu ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.top-menu {
+     position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2ecc40; /* o el color de tu barra */
+  padding: 0 20px;
+}
+
+.top-menu li {
+  margin: 0 18px;
+}
+.top-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Botón para mostrar/ocultar barra lateral */
+/* ...existing code... */
+
+/* ...existing code... */
+
+#toggle-sidebar {
+    position: fixed;
+    top: 45px;
+    left: 10px;
+    z-index: 1001;
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 5px;
+    /* Mostrar el gif como fondo */
+    background-image: url('../img/clic.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 30px 30px;
+    width: 50px;
+    height: 50px;
+    /* Oculta el texto del botón para mostrar solo el gif */
+    text-indent: -9999px;
+}
+
+/* ...existing code... */
+
+
+/* Barra lateral */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0; /* Siempre desde el borde izquierdo */
+    width: 200px;
+    height: 100%;
+    background: #333;
+    color: #fff;
+    transition: transform 0.3s;
+    z-index: 1000;
+    padding-top: 80px;
+    transform: translateX(-220px); /* Oculta la barra fuera de pantalla */
+}
+.sidebar.active {
+    transform: translateX(0); /* Muestra la barra desde el borde izquierdo */
+}
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar nav ul li {
+    margin: 20px 0;
+}
+.sidebar nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Separar el contenido principal de la barra lateral */
+main {
+    margin-left: 220px;
+}
+
+header {
+    margin-left: 0; /* Sin margen izquierdo */
+}
+
+.top-menu {
+    margin-left: 0; /* Sin margen izquierdo */
+}
+/* Carrusel de imágenes */
+#pets-carousel-section {
+  margin-bottom: 20px;
+}
+
+/* Secciones CRUD */
+#crud-crear,
+#crud-editar,
+#crud-eliminar,
+#crud-listar {
+  margin-bottom: 20px;
+}
+
+.carousel-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 30px auto 20px auto;
+  overflow: hidden;
+  position: relative;
+  height: 220px;
+  background: #f8f8f8;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #0001;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.2s linear;
+  will-change: transform;
+  height: 220px;
+  align-items: center;
+}
+.carousel-track img {
+  height: 200px;
+  margin: 0 14px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0002;
+  background: #fff;
+  object-fit: cover;
+}
+
+.top-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2ecc40; /* verde, ajusta si tu barra usa otro color */
+  padding: 0 20px;
+    position: relative; /* <-- Esto es clave */
+}
+
+.huella-menu {
+  display: none;
+  position: absolute;
+  top: 60px;    /* Ajusta según la altura de tu barra */
+  right: 20px;  /* Alineado al botón huella */
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px #0002;
+  z-index: 2000;
+  min-width: 160px;
+  padding: 8px 0;
+    border: 1px solid #2ecc40;
+}
+
+.huella-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  height: 48px;
+}
+.huella-menu a {
+  display: block;
+  padding: 12px 20px;
+  color: #2ecc40; /* Verde visible sobre blanco */
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.huella-menu a:hover {
+  background: #e8f5e9;
+}
+
+.huella-btn img {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+}
+/* Efecto de crecer al hacer clic en el botón de huella */
+.huella-btn:active img {
+  transform: scale(1.4);
+  transition: transform 0.15s;
+}
+
+.huella-btn img {
+  transition: transform 0.15s;
+}

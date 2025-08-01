@@ -1,0 +1,79 @@
+# Pets Paradise
+
+## Descripción del Proyecto
+Pets Paradise es una aplicación web que funciona como un catálogo de mascotas, permitiendo a los usuarios ver, agregar, actualizar y eliminar registros de mascotas. La aplicación está construida con un backend en Node.js usando Express y MongoDB para el almacenamiento de datos, y un frontend sencillo en HTML/CSS.
+
+## Características
+- **Operaciones CRUD**: Los usuarios pueden crear, leer, actualizar y eliminar mascotas.
+- **Gestión de Usuarios**: Los administradores pueden crear y gestionar cuentas de usuario.
+- **Diseño Responsivo**: El frontend es fácil de usar y se adapta a diferentes dispositivos.
+
+## Tecnologías Utilizadas
+- **Backend**: Node.js, Express, MongoDB, Mongoose
+- **Frontend**: HTML, CSS, JavaScript
+
+
+
+## Project Structure
+```
+petsparadise
+├── backend
+│   ├── src
+│   │   ├── app.js
+│   │   ├── controllers
+│   │   │   ├── petsController.js
+│   │   │   └── usersController.js
+│   │   ├── models
+│   │   │   ├── pet.js
+│   │   │   └── user.js
+│   │   ├── routes
+│   │   │   ├── pets.js
+│   │   │   └── users.js
+│   │   └── config
+│   │       └── db.js
+│   ├── package.json
+│   └── README.md
+├── frontend
+│   ├── index.html
+│   ├── css
+│   │   └── styles.css
+│   └── js
+│       └── main.js
+└── README.md
+```
+
+## Instrucciones de Instalación
+
+### Backend
+1. Ve al directorio `backend`.
+2. Instala las dependencias:
+
+   ```
+   npm install
+   ```
+3. Configura la conexión a MongoDB en `backend/src/config/db.js`.
+4. Inicia el servidor:
+   ```
+   npm start
+   ```
+
+### Frontend
+1. Abre `frontend/index.html` en tu navegador para ver la aplicación.
+
+## Endpoints de la API
+- **Mascotas**
+  - `GET /api/pets` - Obtener todas las mascotas
+  - `POST /api/pets` - Crear una nueva mascota
+  - `GET /api/pets/:id` - Obtener una mascota por ID
+  - `PUT /api/pets/:id` - Actualizar una mascota por ID
+  - `DELETE /api/pets/:id` - Eliminar una mascota por ID
+
+- **Usuarios**
+  - `GET /api/users` - Obtener todos los usuarios
+  - `POST /api/users` - Crear un nuevo usuario
+  - `GET /api/users/:id` - Obtener un usuario por ID
+  - `PUT /api/users/:id` - Actualizar un usuario por ID
+  - `DELETE /api/users/:id` - Eliminar un usuario por ID
+
+## Contribuciones
+Siéntete libre de hacer fork al repositorio y enviar pull requests para mejoras o corrección de
